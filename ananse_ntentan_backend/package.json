@@ -19,7 +19,7 @@
     "@google-cloud/text-to-speech": "^6.4.0",
     "@google/generative-ai": "^0.24.1",
     "@huggingface/inference": "^4.13.11",
-    "@langchain/google-genai": "^2.1.14",
+    "@langchain/google-genai": "^2.1.31",
     "axios": "^1.6.7",
     "cors": "^2.8.6",
     "dotenv": "^17.2.3",
